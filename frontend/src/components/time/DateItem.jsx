@@ -7,7 +7,7 @@ export default function Date(){
 
     return (
         <>
-            <p>{date.getMonth() +1}/{date.getDay()}/{startYear + date.getYear()}</p>
+            <p>{date.getMonth() +1}/{date.getDate()}/{startYear + date.getYear()}</p>
         </>
     )
 }
